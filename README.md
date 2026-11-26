@@ -26,5 +26,12 @@ MAE, RMSE, R2 and Adjusted R2.
 ### Project Notebook
 The complete code, output and analysis are available in the notebook uploaded in this repository.
 
+### Decision Log
+I selected multiple linear regression because it uses
+more than one feature to predict house prices.
+I compared it with the single-feature model to check
+whether additional features improved performance.
+
+
 ### Reference
 https://github.com/complexiota
