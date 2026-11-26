@@ -13,6 +13,10 @@ To predict house prices using Multiple Linear Regression.
 ### Dataset
 House Price Prediction Dataset.
 
+###Dataset Source
+the dataset was obtained from kaggle:
+https://www.kaggle.com/datasets/zafarali27/house-price-prediction-dataset
+
 ### Algorithm
 Multiple Linear Regression.
 
